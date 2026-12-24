@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Vito Joyas — Demo visual</title>
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/base.css">
+</head>
+<body>
+<header>
+    <div class="header-contenido">
+        <h1><a href="index.html">Vito Joyas</a></h1>
+        <button type="button" class="menu-toggle" onclick="toggleMenu()" aria-label="Abrir menú">
+            <i class="fas fa-bars"></i>
+        </button>
+        <nav id="menu-principal" class="menu-principal">
+            <a href="#nosotros" onclick="cerrarMenu()">Nosotros</a>
+            <a href="javascript:void(0)" onclick="cerrarMenu(); abrirCalculadora()">Calculadora</a>
+            <a href="#productos" onclick="cerrarMenu()">Productos</a>
+            <a href="#opiniones" onclick="cerrarMenu()">Opiniones</a>
+            <a href="#faq" onclick="cerrarMenu()">Preguntas</a>
+            <a href="#contacto" onclick="cerrarMenu()">Contacto</a>
+        </nav>
+    </div>
+</header>
+<main>
+
+<!-- HERO -->
+<section class="hero" id="hero-slider">
+    <div class="hero-bg active" style="background-image: url('img/hero/1.jpg');"></div>
+    <div class="hero-bg" style="background-image: url('img/hero/2.jpg');"></div>
+    <div class="hero-bg" style="background-image: url('img/hero/3.jpg');"></div>
+    <div class="hero-contenido">
+        <h2>Descubre el valor de tus joyas</h2>
+        <p>La mejor tasación, siempre</p>
+    </div>
+</section>
+
+<!-- CONFIANZA -->
+<section class="confianza reveal">
+    <div class="confianza-item"><i class="fas fa-gem"></i><span>Tasación profesional</span></div>
+    <div class="confianza-item"><i class="fas fa-lock"></i><span>Compra segura</span></div>
+    <div class="confianza-item"><i class="fas fa-chart-line"></i><span>Valores actualizados</span></div>
+    <div class="confianza-item"><i class="fas fa-store"></i><span>Atención en el local</span></div>
+</section>
+
+<!-- NOSOTROS -->
+<section class="nosotros-seccion reveal" id="nosotros">
+    <div class="nosotros-grid">
+        <div class="nosotros-img">
+            <img src="img/nosotros.jpg" alt="Vito Joyas" loading="lazy">
+        </div>
+        <div class="nosotros-texto">
+            <h2>Sobre nosotros</h2>
+            <p>En <strong>Vito Joyas</strong> nos dedicamos a la tasación y venta de piezas exclusivas. Cada joya tiene una historia, y nuestro trabajo es descubrir su verdadero valor con profesionalismo y pasión.</p>
+            <p>Atendemos con y sin turno en nuestro local, ofreciendo una experiencia personalizada y transparente. La tasación se realiza de forma presencial llevando la pieza al local.</p>
+            <a href="https://wa.me/5491172340707?text=Hola%20Vito%20Joyas!%20Quisiera%20hacer%20una%20consulta." target="_blank" class="btn-wsp-inline">
+                <i class="fab fa-whatsapp"></i> Escribinos
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- CALCULADORA -->
+<section class="calc-oro-cta reveal" id="calculadora">
+    <div class="calc-oro-contenedor">
+        <div class="calc-oro-texto">
+            <h2>¿Querés saber cuánto vale tu oro?</h2>
+            <p>Usá nuestra calculadora orientativa según peso, kilates y estado de la pieza.</p>
+        </div>
+        <button type="button" class="btn-calc-oro" onclick="abrirCalculadora()">
+            <i class="fas fa-coins"></i> Calcular valor de mi oro
+        </button>
+    </div>
+</section>
+
+<!-- GALERÍA -->
+<section class="galeria-seccion" id="productos">
+    <h2>Nuestros Productos</h2>
+    <div style="text-align:center; margin-bottom: 2rem;">
+        <button type="button" class="btn-catalogo" onclick="abrirCatalogo()">
+            <i class="fas fa-th-large"></i> Ver catálogo completo
+        </button>
+    </div>
+    <div class="carrusel-contenedor">
+        <div class="carrusel-item active" data-id="1" data-categoria="Anillos">
+            <img src="img/productos/1.jpg" alt="Anillo de oro">
+            <span class="badge-etiqueta">Nuevo</span>
+            <div class="producto-info">
+                <h3>Anillo de oro 18k</h3>
+                <div class="precio-y-btn">
+                    <p class="precio">$ 120.000,00</p>
+                    <button type="button" class="btn-wsp-carrusel" onclick="event.stopPropagation(); abrirProducto(1)">
+                        <i class="fas fa-eye"></i><span>Consultar</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="carrusel-item" data-id="2" data-categoria="Cadenas">
+            <img src="img/productos/2.jpg" alt="Cadena de oro">
+            <div class="producto-info">
+                <h3>Cadena tejida</h3>
+                <div class="precio-y-btn">
+                    <p class="precio">$ 95.000,00</p>
+                    <button type="button" class="btn-wsp-carrusel" onclick="event.stopPropagation(); abrirProducto(2)">
+                        <i class="fas fa-eye"></i><span>Consultar</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="carrusel-item" data-id="3" data-categoria="Aros">
+            <img src="img/productos/3.jpg" alt="Aros de oro">
+            <div class="producto-info">
+                <h3>Aros colgantes</h3>
+                <div class="precio-y-btn">
+                    <p class="precio">$ 45.000,00</p>
+                    <button type="button" class="btn-wsp-carrusel" onclick="event.stopPropagation(); abrirProducto(3)">
+                        <i class="fas fa-eye"></i><span>Consultar</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <button class="carrusel-btn prev" onclick="moverCarrusel(-1)">&#10094;</button>
+        <button class="carrusel-btn next" onclick="moverCarrusel(1)">&#10095;</button>
+    </div>
+</section>
+
+<!-- OPINIONES -->
+<section class="comentarios-seccion reveal" id="opiniones">
+    <h2>Lo que dicen nuestros clientes</h2>
+    <p class="promedio-texto">★ 4.9 / 5 (12 opiniones destacadas)</p>
+    <div class="lista-opiniones">
+        <div class="calificacion">
+            <div class="opinion-header">
+                <span class="avatar-cliente">M</span>
+                <span class="estrellas-mostradas">★★★★★</span>
+                <span class="fecha">15/12/2026</span>
+            </div>
+            <p>Excelente atención y profesionalismo. Me tasaron una pieza heredada con mucho cuidado.</p>
+        </div>
+        <div class="calificacion">
+            <div class="opinion-header">
+                <span class="avatar-cliente">J</span>
+                <span class="estrellas-mostradas">★★★★★</span>
+                <span class="fecha">10/12/2026</span>
+            </div>
+            <p>Muy buena experiencia, precios justos y asesoramiento claro. Recomendable.</p>
+        </div>
+    </div>
+</section>
+
+<!-- FORMULARIO -->
+<section class="formulario-seccion reveal">
+    <h2>Dejanos tu opinión</h2>
+    <div class="formulario-contenedor">
+        <form class="form-opinion" onsubmit="event.preventDefault(); alert('Demo visual: el envío no está activo.');">
+            <fieldset class="estrellas">
+                <legend>Tu puntuación:</legend>
+                <input type="radio" id="est5" name="puntuacion" value="5" required>
+                <label for="est5" title="5 estrellas">★</label>
+                <input type="radio" id="est4" name="puntuacion" value="4">
+                <label for="est4" title="4 estrellas">★</label>
+                <input type="radio" id="est3" name="puntuacion" value="3">
+                <label for="est3" title="3 estrellas">★</label>
+                <input type="radio" id="est2" name="puntuacion" value="2">
+                <label for="est2" title="2 estrellas">★</label>
+                <input type="radio" id="est1" name="puntuacion" value="1">
+                <label for="est1" title="1 estrella">★</label>
+            </fieldset>
+            <textarea name="comentario" placeholder="Contanos tu experiencia con Vito Joyas..." required minlength="5" maxlength="1000"></textarea>
+            <button type="submit">Enviar opinión</button>
+        </form>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-seccion reveal" id="faq">
+    <h2>Preguntas frecuentes</h2>
+    <div class="faq-lista">
+        <details>
+            <summary>¿Cómo es el proceso de tasación?</summary>
+            <p>La tasación real se realiza de forma presencial. Tenés que acercar la pieza al local para que podamos evaluarla profesionalmente y darte un valor definitivo.</p>
+        </details>
+        <details>
+            <summary>¿Hacen envíos?</summary>
+            <p>No realizamos envíos. Las operaciones se coordinan y concretan directamente en el local.</p>
+        </details>
+        <details>
+            <summary>¿Puedo ver la joya antes de comprar?</summary>
+            <p>Sí, podés acercarte al local para ver la pieza en detalle antes de decidir.</p>
+        </details>
+        <details>
+            <summary>¿Aceptan permuta o piezas usadas?</summary>
+            <p>Sí, evaluamos tu joya actual como parte de pago llevándola al local. Consultanos por WhatsApp para coordinar.</p>
+        </details>
+    </div>
+</section>
+
+<!-- WHATSAPP -->
+<section class="whatsapp-seccion reveal" id="contacto">
+    <div class="whatsapp-contenedor">
+        <h2>¿Queres hacer una consulta o programar una visita?</h2>
+        <p>No dudes en contactarte con nosotros!</p>
+        <a href="https://wa.me/5491172340707?text=Hola%20Vito%20Joyas!%20Quisiera%20hacer%20una%20consulta." class="btn-wsp-gigante" target="_blank">
+            <i class="fab fa-whatsapp"></i> comunícate por WhatsApp
+        </a>
+    </div>
+</section>
+
+<!-- MODAL CALCULADORA -->
+<div id="calc-oro-modal" class="modal-overlay" onclick="cerrarCalculadora(event)"
+     data-precio24="198000"
+     data-aj-excelente="100"
+     data-aj-bueno="90"
+     data-aj-regular="80"
+     data-aj-danado-min="30"
+     data-aj-danado-max="70"
+     data-pur-24="0.999"
+     data-pur-22="0.916"
+     data-pur-18="0.750"
+     data-pur-14="0.585"
+     data-pur-10="0.417">
+    <div class="modal-contenido calc-oro-modal-contenido" onclick="event.stopPropagation()">
+        <div class="modal-header">
+            <h2>Calculadora de oro orientativa</h2>
+            <button type="button" class="modal-cerrar" onclick="cerrarCalculadora()" aria-label="Cerrar">&times;</button>
+        </div>
+        <div class="modal-body calc-oro-body">
+            <div class="calc-oro-form">
+                <label>Peso de la pieza (gramos)</label>
+                <input type="number" id="calc-peso" step="0.1" min="0" placeholder="Ej: 5.5">
+                <label>Kilates</label>
+                <select id="calc-kilates">
+                    <option value="24">24k</option>
+                    <option value="22">22k</option>
+                    <option value="18" selected>18k</option>
+                    <option value="14">14k</option>
+                    <option value="10">10k</option>
+                </select>
+                <label>Estado de la pieza</label>
+                <select id="calc-estado">
+                    <option value="excelente">Excelente</option>
+                    <option value="bueno">Bueno</option>
+                    <option value="regular">Regular</option>
+                    <option value="danado">Dañado / con impurezas</option>
+                </select>
+                <button type="button" class="btn-calc-calcular" onclick="calcularOro()">
+                    <i class="fas fa-calculator"></i> Calcular
+                </button>
+                <p class="calc-aviso">
+                    Valor estimado orientativo del oro contenido. No constituye oferta formal. No incluye piedras preciosas, mano de obra ni IVA. La tasación real se realiza únicamente llevando la pieza al local.
+                </p>
+            </div>
+            <div class="calc-oro-resultado" id="calc-resultado">
+                <p class="calc-resultado-label">Resultado estimado</p>
+                <p class="calc-resultado-valor" id="calc-valor">$ 0,00</p>
+                <p class="calc-resultado-detalle" id="calc-detalle"></p>
+                <a href="https://wa.me/5491172340707?text=Hola%20Vito%20Joyas!%20Quisiera%20consultar%20por%20una%20tasaci%C3%B3n." target="_blank" class="btn-wsp-catalogo" style="width:100%; margin-top:1rem;">
+                    <i class="fab fa-whatsapp"></i> Consultar por WhatsApp
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL CATÁLOGO -->
+<div id="catalogo-modal" class="modal-overlay" onclick="cerrarCatalogo(event)">
+    <div class="modal-contenido" onclick="event.stopPropagation()" style="width: 95vw !important; max-width: 1200px !important; min-width: 320px !important;">
+        <div class="modal-header">
+            <h2>Catálogo Completo</h2>
+            <button type="button" class="modal-cerrar" onclick="cerrarCatalogo()" aria-label="Cerrar">&times;</button>
+        </div>
+        <div class="catalogo-filtros">
+            <button class="filtro-btn activo" data-cat="todas" onclick="filtrarCatalogo('todas', this)">Todas</button>
+            <button class="filtro-btn" data-cat="Anillos" onclick="filtrarCatalogo('Anillos', this)">Anillos</button>
+            <button class="filtro-btn" data-cat="Cadenas" onclick="filtrarCatalogo('Cadenas', this)">Cadenas</button>
+            <button class="filtro-btn" data-cat="Aros" onclick="filtrarCatalogo('Aros', this)">Aros</button>
+        </div>
+        <div class="modal-body">
+            <div class="catalogo-grid" style="display:grid; grid-template-columns: repeat(auto-fill, 210px); gap: 1.2rem; justify-content: center; width: 100%;">
+                <div class="catalogo-item" data-categoria="Anillos" data-id="1" onclick="abrirProducto(1)" style="width: 210px; height: 256px; position: relative; background: #000; border: 1px solid var(--borde); border-radius: var(--radio); overflow: hidden; cursor: pointer;">
+                    <img src="img/productos/1.jpg" alt="Anillo de oro" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                    <span class="badge-etiqueta">Nuevo</span>
+                    <div class="producto-info" style="position: absolute; bottom: 0; left: 0; right: 0; padding: 1rem 0.8rem 0.8rem; background: linear-gradient(to top, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.65) 60%, transparent 100%); text-align: center; pointer-events: none;">
+                        <h3 style="font-family: var(--fuente-titulos); color: var(--dorado); font-size: 1.05rem; margin-bottom: 0.2rem; text-transform: uppercase; letter-spacing: 1px; text-shadow: 0 2px 4px rgba(0,0,0,0.8);">Anillo de oro 18k</h3>
+                        <p class="precio" style="font-family: var(--fuente); color: #fff; font-size: 0.95rem; font-weight: 700; margin: 0;">$ 120.000,00</p>
+                    </div>
+                </div>
+                <div class="catalogo-item" data-categoria="Cadenas" data-id="2" onclick="abrirProducto(2)" style="width: 210px; height: 256px; position: relative; background: #000; border: 1px solid var(--borde); border-radius: var(--radio); overflow: hidden; cursor: pointer;">
+                    <img src="img/productos/2.jpg" alt="Cadena tejida" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                    <div class="producto-info" style="position: absolute; bottom: 0; left: 0; right: 0; padding: 1rem 0.8rem 0.8rem; background: linear-gradient(to top, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.65) 60%, transparent 100%); text-align: center; pointer-events: none;">
+                        <h3 style="font-family: var(--fuente-titulos); color: var(--dorado); font-size: 1.05rem; margin-bottom: 0.2rem; text-transform: uppercase; letter-spacing: 1px; text-shadow: 0 2px 4px rgba(0,0,0,0.8);">Cadena tejida</h3>
+                        <p class="precio" style="font-family: var(--fuente); color: #fff; font-size: 0.95rem; font-weight: 700; margin: 0;">$ 95.000,00</p>
+                    </div>
+                </div>
+                <div class="catalogo-item" data-categoria="Aros" data-id="3" onclick="abrirProducto(3)" style="width: 210px; height: 256px; position: relative; background: #000; border: 1px solid var(--borde); border-radius: var(--radio); overflow: hidden; cursor: pointer;">
+                    <img src="img/productos/3.jpg" alt="Aros colgantes" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                    <div class="producto-info" style="position: absolute; bottom: 0; left: 0; right: 0; padding: 1rem 0.8rem 0.8rem; background: linear-gradient(to top, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.65) 60%, transparent 100%); text-align: center; pointer-events: none;">
+                        <h3 style="font-family: var(--fuente-titulos); color: var(--dorado); font-size: 1.05rem; margin-bottom: 0.2rem; text-transform: uppercase; letter-spacing: 1px; text-shadow: 0 2px 4px rgba(0,0,0,0.8);">Aros colgantes</h3>
+                        <p class="precio" style="font-family: var(--fuente); color: #fff; font-size: 0.95rem; font-weight: 700; margin: 0;">$ 45.000,00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal-footer">
+            <a href="https://wa.me/5491172340707?text=Hola%20Vito%20Joyas!%20Quisiera%20consultar%20por%20sus%20productos." target="_blank" class="btn-wsp-catalogo">
+                <i class="fab fa-whatsapp"></i> Consultar por WhatsApp
+            </a>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL PRODUCTO -->
+<div id="producto-modal" class="modal-overlay" onclick="cerrarProducto(event)">
+    <div class="modal-contenido producto-modal-contenido" onclick="event.stopPropagation()" style="max-width: 820px;">
+        <div class="modal-header" style="padding: 1rem 1.5rem;">
+            <h2 id="pm-nombre">Producto</h2>
+            <button type="button" class="modal-cerrar" onclick="cerrarProducto()" aria-label="Cerrar">&times;</button>
+        </div>
+        <div class="modal-body producto-modal-body" style="padding: 1.2rem 1.5rem; display: grid; grid-template-columns: 330px 1fr; gap: 1.5rem; align-items: start;">
+            <div class="pm-galeria" style="display:flex; flex-direction:column; gap:0.6rem;">
+                <div class="pm-img-principal" id="pm-img-principal" style="position: relative; width: 330px; height: 403px; background: #000; border: 1px solid var(--borde); border-radius: var(--radio); overflow: hidden; display:flex; align-items:center; justify-content:center;">
+                    <img id="pm-img" src="" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                </div>
+            </div>
+            <div class="pm-info">
+                <p class="pm-precio" id="pm-precio" style="font-size: 1.4rem; font-weight: 700; color: var(--dorado); margin-bottom: 0.3rem;"></p>
+                <p class="pm-categoria" id="pm-categoria" style="color: var(--texto-suave); margin-bottom: 0.8rem; font-size: 0.85rem; text-transform: uppercase;"></p>
+                <a id="pm-wsp" href="https://wa.me/5491172340707?text=Hola%20Vito%20Joyas!%20Me%20interesa%20un%20producto." target="_blank" class="btn-wsp-catalogo" style="width:100%; margin-bottom:0.6rem; padding:0.7rem 1rem; font-size:0.9rem;">
+                    <i class="fab fa-whatsapp"></i> Consultar por WhatsApp
+                </a>
+                <form class="pm-consulta-form" onsubmit="event.preventDefault(); alert('Demo visual: el envío no está activo.');">
+                    <h3 style="margin-bottom: 0.5rem; font-size: 0.95rem;">Consulta rápida</h3>
+                    <input type="text" name="nombre" placeholder="Tu nombre" required style="padding:0.5rem; margin-bottom:0.5rem; font-size:0.85rem;">
+                    <div class="contacto-opciones" style="margin-bottom:0.4rem; font-size:0.8rem;">
+                        <label><input type="radio" name="tipo_contacto" value="whatsapp" checked> WhatsApp</label>
+                        <label><input type="radio" name="tipo_contacto" value="email"> Email</label>
+                    </div>
+                    <input type="text" name="contacto" placeholder="Tu número de WhatsApp" required style="padding:0.5rem; margin-bottom:0.5rem; font-size:0.85rem;">
+                    <textarea name="mensaje" placeholder="Tu consulta..." required style="padding:0.5rem; margin-bottom:0.5rem; min-height:55px; font-size:0.85rem;"></textarea>
+                    <button type="submit" style="padding:0.6rem; font-size:0.85rem;">Enviar consulta</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<a href="https://wa.me/5491172340707?text=Hola%20Vito%20Joyas!%20Quisiera%20hacer%20una%20consulta." class="wsp-flotante" target="_blank" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+</main>
+<footer>
+    <div class="footer-contenido">
+        <p>&copy; 2026 Vito Joyas — Todos los derechos reservados.</p>
+        <p class="footer-aviso">Los precios publicados son de referencia y pueden variar sin previo aviso. No realizamos envíos. Las operaciones y la tasación se realizan únicamente en el local.</p>
+        <div class="footer-links">
+            <a href="politica-privacidad.html">Política de Privacidad</a>
+        </div>
+        <div class="footer-social">
+            <a href="https://wa.me/5491172340707?text=Hola%20Vito%20Joyas!%20Quisiera%20hacer%20una%20consulta." target="_blank" class="social-btn wsp" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://www.instagram.com/vitojoyeria/" target="_blank" class="social-btn ig" title="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+    </div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
