@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin — Dashboard (Demo visual) | Vito Joyas</title>
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="stylesheet" href="css/base.css">
+</head>
+<body>
+<main>
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:2rem; border-bottom:1px solid #ddd; padding-bottom:1rem;">
+        <h2 style="margin:0; text-align:left;">Panel de Control (Demo visual)</h2>
+        <a href="index.html" style="font-weight:bold; color:#c0392b;">Volver al sitio</a>
+    </div>
+
+    <div class="alerta alerta-ok">Demo visual estática: los formularios no guardan cambios.</div>
+
+    <h3 style="text-align: left; margin-top: 2rem;">Configuración de la Calculadora de Oro</h3>
+    <div style="background: var(--fondo-alt); padding: 2rem; border-radius: var(--radio); border: 1px solid var(--borde); margin-bottom: 3rem;">
+        <form onsubmit="event.preventDefault();" style="display: flex; gap: 1rem; flex-wrap: wrap; align-items: flex-end;">
+            <div style="flex: 1; min-width: 180px;">
+                <label style="display:block; margin-bottom:0.5rem; color:var(--texto-suave);">Precio Oro 24k (por gramo en $)</label>
+                <input type="number" value="198000" style="width:100%; padding:0.8rem; background:var(--fondo); border:1px solid var(--borde); color:var(--texto); border-radius:var(--radio);">
+            </div>
+            <div style="width: 100px;">
+                <label style="display:block; margin-bottom:0.5rem; color:var(--texto-suave);">Excelente (%)</label>
+                <input type="number" value="100" style="width:100%; padding:0.8rem; background:var(--fondo); border:1px solid var(--borde); color:var(--texto); border-radius:var(--radio);">
+            </div>
+            <div style="width: 100px;">
+                <label style="display:block; margin-bottom:0.5rem; color:var(--texto-suave);">Bueno (%)</label>
+                <input type="number" value="90" style="width:100%; padding:0.8rem; background:var(--fondo); border:1px solid var(--borde); color:var(--texto); border-radius:var(--radio);">
+            </div>
+            <div style="width: 100px;">
+                <label style="display:block; margin-bottom:0.5rem; color:var(--texto-suave);">Regular (%)</label>
+                <input type="number" value="80" style="width:100%; padding:0.8rem; background:var(--fondo); border:1px solid var(--borde); color:var(--texto); border-radius:var(--radio);">
+            </div>
+            <div style="width: 100px;">
+                <label style="display:block; margin-bottom:0.5rem; color:var(--texto-suave);">Dañado mín. (%)</label>
+                <input type="number" value="30" style="width:100%; padding:0.8rem; background:var(--fondo); border:1px solid var(--borde); color:var(--texto); border-radius:var(--radio);">
+            </div>
+            <div style="width: 100px;">
+                <label style="display:block; margin-bottom:0.5rem; color:var(--texto-suave);">Dañado máx. (%)</label>
+                <input type="number" value="70" style="width:100%; padding:0.8rem; background:var(--fondo); border:1px solid var(--borde); color:var(--texto); border-radius:var(--radio);">
+            </div>
+            <button type="submit" style="padding: 0.8rem 1.5rem; background: var(--dorado); color: #000; border: none; border-radius: var(--radio); font-weight: 700; cursor: pointer;">Guardar</button>
+        </form>
+    </div>
+
+    <h3 style="text-align: left; margin-top: 2rem;">Gestión de Productos</h3>
+    <div style="background: var(--fondo-alt); padding: 2rem; border-radius: var(--radio); border: 1px solid var(--borde); margin-bottom: 3rem;">
+        <form onsubmit="event.preventDefault();" style="display: flex; gap: 1rem; flex-wrap: wrap; align-items: flex-end;">
+            <div style="flex: 1; min-width: 180px;">
+                <label style="display:block; margin-bottom:0.5rem; color:var(--texto-suave);">Nombre</label>
+                <input type="text" placeholder="Anillo de oro 18k" style="width:100%; padding:0.8rem; background:var(--fondo); border:1px solid var(--borde); color:var(--texto); border-radius:var(--radio);">
+            </div>
+            <div style="width: 120px;">
+                <label style="display:block; margin-bottom:0.5rem; color:var(--texto-suave);">Precio ($)</label>
+                <input type="number" placeholder="120000" style="width:100%; padding:0.8rem; background:var(--fondo); border:1px solid var(--borde); color:var(--texto); border-radius:var(--radio);">
+            </div>
+            <div style="width: 150px;">
+                <label style="display:block; margin-bottom:0.5rem; color:var(--texto-suave);">Categoría</label>
+                <select style="width:100%; padding:0.8rem; background:var(--fondo); border:1px solid var(--borde); color:var(--texto); border-radius:var(--radio);">
+                    <option>Anillos</option>
+                    <option>Cadenas</option>
+                    <option>Aros</option>
+                    <option>Pulseras</option>
+                    <option>Relojes</option>
+                    <option>Dijes</option>
+                    <option>Esclavas</option>
+                    <option>General</option>
+                </select>
+            </div>
+            <div style="width: 130px;">
+                <label style="display:block; margin-bottom:0.5rem; color:var(--texto-suave);">Etiqueta</label>
+                <input type="text" placeholder="Nuevo, Oferta..." style="width:100%; padding:0.8rem; background:var(--fondo); border:1px solid var(--borde); color:var(--texto); border-radius:var(--radio);">
+            </div>
+            <div style="flex: 1; min-width: 180px;">
+                <label style="display:block; margin-bottom:0.5rem; color:var(--texto-suave);">Imagen principal</label>
+                <input type="file" style="width:100%; padding:0.6rem; background:var(--fondo); border:1px solid var(--borde); color:var(--texto); border-radius:var(--radio);">
+            </div>
+            <div style="flex: 1; min-width: 180px;">
+                <label style="display:block; margin-bottom:0.5rem; color:var(--texto-suave);">Galería (opcional)</label>
+                <input type="file" multiple style="width:100%; padding:0.6rem; background:var(--fondo); border:1px solid var(--borde); color:var(--texto); border-radius:var(--radio);">
+            </div>
+            <button type="submit" style="padding: 0.8rem 1.5rem; background: var(--dorado); color: #000; border: none; border-radius: var(--radio); font-weight: 700; cursor: pointer;">Agregar</button>
+        </form>
+    </div>
+
+    <table style="margin-bottom: 4rem;">
+        <thead>
+            <tr>
+                <th>Imagen</th>
+                <th>Nombre, Precio, Categoría, Etiqueta</th>
+                <th>Estado</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><img src="img/productos/1.jpg" alt="Anillo" style="width: 60px; height: 60px; object-fit: cover; border-radius: 4px;"></td>
+                <td>
+                    <div style="display:flex; gap:0.5rem; align-items:center; flex-wrap:wrap;">
+                        <input type="text" value="Anillo de oro 18k" style="flex:1; min-width:120px; padding:0.5rem; background:var(--fondo); border:1px solid var(--borde); color:var(--texto); border-radius:var(--radio);">
+                        <input type="number" value="120000" style="width:100px; padding:0.5rem; background:var(--fondo); border:1px solid var(--borde); color:var(--texto); border-radius:var(--radio);">
+                        <select style="width:120px; padding:0.5rem; background:var(--fondo); border:1px solid var(--borde); color:var(--texto); border-radius:var(--radio);"><option>Anillos</option></select>
+                        <input type="text" value="Nuevo" style="width:90px; padding:0.5rem; background:var(--fondo); border:1px solid var(--borde); color:var(--texto); border-radius:var(--radio);">
+                        <button type="button" class="btn-aprobar">Guardar</button>
+                    </div>
+                </td>
+                <td><span style="color:var(--verde-aprobar); font-weight:700;">Visible</span></td>
+                <td>
+                    <button type="button" class="btn-aprobar">Ocultar</button>
+                    <button type="button" class="btn-borrar">Borrar</button>
+                </td>
+            </tr>
+            <tr>
+                <td><img src="img/productos/2.jpg" alt="Cadena" style="width: 60px; height: 60px; object-fit: cover; border-radius: 4px;"></td>
+                <td>
+                    <div style="display:flex; gap:0.5rem; align-items:center; flex-wrap:wrap;">
+                        <input type="text" value="Cadena tejida" style="flex:1; min-width:120px; padding:0.5rem; background:var(--fondo); border:1px solid var(--borde); color:var(--texto); border-radius:var(--radio);">
+                        <input type="number" value="95000" style="width:100px; padding:0.5rem; background:var(--fondo); border:1px solid var(--borde); color:var(--texto); border-radius:var(--radio);">
+                        <select style="width:120px; padding:0.5rem; background:var(--fondo); border:1px solid var(--borde); color:var(--texto); border-radius:var(--radio);"><option>Cadenas</option></select>
+                        <input type="text" value="" style="width:90px; padding:0.5rem; background:var(--fondo); border:1px solid var(--borde); color:var(--texto); border-radius:var(--radio);">
+                        <button type="button" class="btn-aprobar">Guardar</button>
+                    </div>
+                </td>
+                <td><span style="color:var(--verde-aprobar); font-weight:700;">Visible</span></td>
+                <td>
+                    <button type="button" class="btn-aprobar">Ocultar</button>
+                    <button type="button" class="btn-borrar">Borrar</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <hr style="border:0; border-top:1px solid var(--borde); margin: 4rem 0;">
+    <h3 style="text-align: left;">Consultas rápidas (1)</h3>
+    <table style="margin-bottom: 4rem;">
+        <thead>
+            <tr>
+                <th>Producto</th>
+                <th>Nombre</th>
+                <th>Contacto</th>
+                <th>Mensaje</th>
+                <th>Fecha</th>
+                <th>Estado</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Anillo de oro 18k</td>
+                <td>María</td>
+                <td><strong>WhatsApp:</strong> 11 5555-5555</td>
+                <td>¿Está disponible?</td>
+                <td>15/12/2026</td>
+                <td>Pendiente</td>
+                <td>
+                    <button type="button" class="btn-aprobar">Atender</button>
+                    <button type="button" class="btn-borrar">Borrar</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <hr style="border:0; border-top:1px solid var(--borde); margin: 4rem 0;">
+    <h2 style="text-align:left; margin-bottom: 2rem;">Gestión de Opiniones</h2>
+    <p style="margin-bottom: 2rem; font-size: 1.1rem;">
+        <strong>Media destacada (solo ≥4★ aprobadas):</strong>
+        <span style="color:var(--dorado);">★ 4.9 / 5</span>
+        (12 opiniones)
+    </p>
+
+    <h3 style="text-align: left;">Opiniones pendientes (1)</h3>
+    <table>
+        <thead><tr><th>Estrellas</th><th>Comentario</th><th>IP</th><th>Fecha</th><th>Acciones</th></tr></thead>
+        <tbody>
+            <tr>
+                <td style="color:var(--dorado);">★★★★★</td>
+                <td>Excelente atención</td>
+                <td>127.0.0.1</td>
+                <td>15/12/2026</td>
+                <td>
+                    <button type="button" class="btn-aprobar">Aprobar</button>
+                    <button type="button" class="btn-borrar">Borrar</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <br><hr style="border:0; border-top:1px solid var(--borde); margin: 2rem 0;"><br>
+
+    <h3 style="text-align: left;">Opiniones aprobadas (2)</h3>
+    <p style="margin-bottom: 1rem;"><em>Solo las de 4★ o 5★ se muestran en la página principal.</em></p>
+    <table>
+        <thead><tr><th>Estrellas</th><th>Comentario</th><th>IP</th><th>Fecha</th><th>Acciones</th></tr></thead>
+        <tbody>
+            <tr>
+                <td style="color:var(--dorado);">★★★★★</td>
+                <td>Excelente atención y profesionalismo...</td>
+                <td>127.0.0.1</td>
+                <td>15/12/2026</td>
+                <td><button type="button" class="btn-borrar">Borrar</button></td>
+            </tr>
+            <tr>
+                <td style="color:var(--dorado);">★★★★★</td>
+                <td>Muy buena experiencia...</td>
+                <td>127.0.0.1</td>
+                <td>10/12/2026</td>
+                <td><button type="button" class="btn-borrar">Borrar</button></td>
+            </tr>
+        </tbody>
+    </table>
+
+</main>
+</body>
+</html>
